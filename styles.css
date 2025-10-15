@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #1a1a2e;
+    color: #ffee58;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+h1{
+    font-size: 25px;
+}
+
+.game-container, #wish-container {
+    text-align: center;
+    background: #23244b;
+    border-radius: 15px;
+    padding: 28px 20px;
+    max-width: 330px;
+    width: 100%;
+    box-shadow: 0 0 30px #ffd70080;
+    margin-top: 40px;
+}
+
+#password-container {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+#password-input {
+    padding: 10px;
+    flex: 1;
+    border: none;
+    border-radius: 7px;
+    font-size: 1.1em;
+    background: #1a1a2e;
+    color: #ffeaa7;
+    box-shadow: 0 0 5px #ffd70060;
+}
+
+#password-input:focus {
+    outline: 2px solid #ffd700;
+}
+
+#submit-btn {
+    padding: 10px 20px;
+    background: linear-gradient(90deg,#FFD700 0%,#FFA500 100%);
+    border: none;
+    border-radius: 7px;
+    color: #23244b;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform .2s;
+}
+
+#submit-btn:hover {
+    transform: scale(1.08);
+    background: linear-gradient(90deg,#FFA500 0%,#FFD700 100%);
+}
+
+#error-msg {
+    color: #ff5964;
+    font-weight: bold;
+    min-height: 18px;
+}
+
+.hidden {
+    display: none;
+}
+
+.diya-img {
+    width: 110px;
+    margin: 18px auto 6px auto;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #FFD70080;
+    animation: bounce 1.4s infinite alternate;
+}
+@keyframes bounce {
+    0% { transform: translateY(0);}
+    50% { transform: translateY(-12px);}
+    100% { transform: translateY(0);}
+}
+
+.shine {
+    background: linear-gradient(90deg,#FFD700 40%,#FFA500 70%, #FFD700 100%);
+    background-size: 200% auto;
+    color: #23244b;
+    font-weight: 700;
+    font-size: 2em;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shineAnim 1.7s linear infinite;
+}
+@keyframes shineAnim {
+    to {background-position:200% center;}
+}
+
+.wish-text {
+    font-size: 1.14em;
+    font-weight: 500;
+    color: #ffeaa7;
+    margin: 14px 0;
+}
+
+#sparkles {
+    position: relative;
+    margin-top: 24px;
+    height: 100px;
+}
+.sparkle {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: linear-gradient(120deg,#FFD700,#FFA500,#fffbe6);
+    border-radius: 50%;
+    box-shadow: 0 0 16px #FFD70080;
+    animation: sparkleAnim 1.3s infinite ease-in-out alternate;
+}
+@keyframes sparkleAnim {
+    0% { opacity: 0.65; transform: scale(1) translateY(0); }
+    50% { opacity: 1; transform: scale(1.27) translateY(-14px); }
+    100% { opacity: 0.65; transform: scale(1) translateY(0); }
+}
+
+/* Responsive for mobile */
+@media (max-width: 420px) {
+    .game-container, #wish-container {
+        padding: 16px;
+        max-width: 96vw;
+        margin-top: 18px;
+    }
+    .diya-img {
+        width: 76px;
+    }
+    .shine {
+        font-size: 1.17em;
+    }
+}
